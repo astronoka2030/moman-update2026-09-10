@@ -487,3 +487,26 @@ details[open] .chevron {
 .back-to-top:hover {
   transform: translateY(-2px);
 }
+
+
+/* Adjust section accent colors to match screenshot style */
+.section-adjust .section-header {
+  border-left-color: #6b5280;
+}
+.section-adjust .section-title {
+  color: #6b5280;
+}
+.section-fix .section-header {
+  border-left-color: #475569;
+}
+.section-fix .section-title {
+  color: #475569;
+}
+
+details[open] > .item-summary {
+  border-bottom: 1px solid #eef2f6;
+}
+.item-card .item-content {
+  border-top: none;
+  padding: 14px 18px 18px;
+}
