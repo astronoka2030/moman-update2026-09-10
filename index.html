@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>モーマンタイム アップデート情報（2026年9月10日）</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-eyebrow">MOMAN TIME / UPDATE</div>
+    <h1 class="hero-title">アップデート情報</h1>
+    <p class="hero-subtitle">新機能・イベント・調整内容</p>
+  </header>
+
+  <nav class="tabs-wrap" aria-label="セクション切り替え">
+    <div class="tabs">
+      <a href="#add" class="tab-btn active" data-target="add">追加</a>
+      <a href="#adjust" class="tab-btn" data-target="adjust">調整</a>
+      <a href="#fix" class="tab-btn" data-target="fix">修復</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="action-center">
+      <a href="original.html" class="pill-link-btn">公告の原文を見る →</a>
+    </div>
+
+    <!-- 定例メンテナンス -->
+    <section class="maint-card" aria-labelledby="maint-heading">
+      <div class="maint-header">
+        <div class="maint-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+            <path d="M12 14v3l2 1"></path>
+          </svg>
+        </div>
+        <div>
+          <div class="maint-eyebrow">SCHEDULED MAINTENANCE</div>
+          <h2 class="maint-title" id="maint-heading">定例メンテナンス</h2>
+        </div>
+      </div>
+      <div class="maint-body">
+        <div class="maint-date">2026年9月10日（木）</div>
+        <div class="maint-time-row">
+          <div class="maint-time">16:00<span class="dash">—</span>18:00</div>
+          <span class="duration-badge">約2時間</span>
+        </div>
+        <div class="maint-note">
+          <svg class="maint-note-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="16" x2="12" y2="12"></line>
+            <line x1="12" y1="8" x2="12.01" y2="8"></line>
+          </svg>
+          <span>メンテナンス中はゲームにログインできません。</span>
+        </div>
+        <p class="maint-subnote">※ 終了時刻は予定です。実際の状況により前後する場合があります。</p>
+      </div>
+    </section>
+
+    <!-- 追加内容 -->
+    <section id="add" class="section">
+      <div class="section-header">
+        <h2 class="section-title">追加内容</h2>
+        <span class="section-count">11項目</span>
+      </div>
+
+      <div class="card-list">
+        <details class="item-card" open>
+          <summary class="item-summary">
+            <span class="item-summary-left"><span class="num-badge">一</span>決戦凌雲イベントを追加</span>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="item-content">
+            <h4>概要・組分け</h4>
+            <ul>
+              <li>3人1組（1〜3人）のチームで対戦。敗退後も観戦・順位予想で報酬あり。</li>
+              <li>領主レベルに応じたグループ分け。上限超過時は戦力均衡が発動。</li>
+            </ul>
+            <h4>日程（全7日間）</h4>
+            <ul>
+              <li><strong>英雄集結（編成）</strong>：公示10:00〜龍争虎闘開始1時間前まで。終了後に部隊ロック。</li>
+              <li><strong>龍争虎闘（予選）</strong>：3日間（毎日1ラウンド・21時開始）。ポイント上位が進出。</li>
+              <li><strong>凌雲の頂（決勝）</strong>：3日間（毎日1ラウンド）。最終ラウンドで最終順位決定。</li>
+            </ul>
+            <h4>戦闘・報酬</h4>
+            <ul>
+              <li>車輪戦形式で名士戦闘。1人撃破ごとに活力-20（活力1減少につき全属性-1%）。</li>
+              <li>毎日初回挑戦で道具報酬、順位に応じて凌雲コイン・ポイント報酬・順位報酬。</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="item-card">
+          <summary class="item-summary">
+            <span class="item-summary-left"><span class="num-badge">二</span>新規西域開拓イベント</span>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="item-content">
+            <ul>
+              <li><strong>開放時間</strong>：毎日10:00〜22:00（22:00〜翌10:00は休止）。</li>
+              <li><strong>使節団編成</strong>：最大2名（隊長1・隊員1）。初回作成無料、再作成は玉璧消費。</li>
+              <li><strong>マップ・体力</strong>：初期体力上限20。「羊皮の水袋」や砂漠のオアシスで回復可能。</li>
+              <li><strong>事件</strong>：匈奴の追手（標記で隊友の協力攻撃可）、西域の宝箱、西域の魔女、砂漠のオアシス、謎の胡商、埋もれた秘宝。</li>
+              <li><strong>商店・順位</strong>：専用の西域商店あり。「章節クリア」「個人ポイント」の2番付。</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="item-card">
+          <summary class="item-summary">
+            <span class="item-summary-left"><span class="num-badge">三</span>新規七タイベント「星縁の奇遇」</span>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="item-content">
+            <ul>
+              <li>知己を1人選んで贈り物を上下左右にスライド合成（最大Lv.11）。好感ハート付き合成で好感度UP。</li>
+              <li>サポート道具：<strong>玉槌</strong>（消去）・<strong>銀の留め金</strong>（位置交換）・<strong>金粉</strong>（1レベルUP）。</li>
+              <li>Lv.11合成でイベント談話チャンネルに祝儀袋を自動配布。過去最高1回スコアで順位決定。</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="item-card">
+          <summary class="item-summary">
+            <span class="item-summary-left"><span class="num-badge">四</span>七タイベント「星海の宝探し」を追加</span>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="item-content">
+            <ul>
+              <li>星盤を消費して1〜6マス進み、1周ごとに大賞枠から抽選（各確率1/3・重複なし）。</li>
+              <li>選択報酬・限定選択報酬は抽選前に選択。一括探索・毎日任務・イベント商店あり。</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="item-card">
+          <summary class="item-summary">
+            <span class="item-summary-left"><span class="num-badge">五</span>経済系神話国策を新たに追加</span>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="item-content">
+            <p>「治世玉冊」で有効化・昇級し、喝破率・抗喝破率・ダメージバフ/軽減などを獲得できます。</p>
+            <ul>
+              <li><strong>万世永昌（教育）</strong>：推行で全資源産出を即時獲得。3回ごとに選択資源札を追加獲得。</li>
+              <li><strong>経天緯地（研究）</strong>：推行で研究時間を即時短縮。3回ごとに加速札を追加獲得。</li>
+              <li><strong>天下を結ぶ（貿易）</strong>：推行で市場資源販売を即時完了。3回ごとに通商急招を追加獲得。</li>
+            </ul>
+          </div>
+        </details>
+
+        <div class="simple-card"><span class="num-badge">六</span><span>紬アシスタントの名士訪問に広告視聴機能を追加</span></div>
+        <div class="simple-card"><span class="num-badge">七</span><span>時代一覧で一覧表示できる時代リストを追加</span></div>
+        <div class="simple-card"><span class="num-badge">八</span><span>パックの累計購入回数に関するルール説明を追加</span></div>
+        <div class="simple-card"><span class="num-badge">九</span><span>戦報で双方の戦力表示を追加</span></div>
+        <div class="simple-card"><span class="num-badge">十</span><span>自選道具使用時に数量を手入力できる機能を追加</span></div>
+        <div class="simple-card"><span class="num-badge">十一</span><span>時空征伐の懸賞報酬を一括受取できる機能を追加</span></div>
+      </div>
+    </section>
+
+    <!-- 調整内容 -->
+    <section id="adjust" class="section">
+      <div class="section-header">
+        <h2 class="section-title">調整内容</h2>
+        <span class="section-count">14項目</span>
+      </div>
+
+      <div class="card-list">
+        <details class="item-card">
+          <summary class="item-summary">
+            <span class="item-summary-left"><span class="num-badge">一</span>世界遠征の仕様を改善</span>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="item-content">
+            <ul>
+              <li>攻城時の同時戦闘数を6隊に拡張し、戦闘時間・行軍速度を調整。</li>
+              <li>ボタン配置最適化、準備期間追加、「城戦-戦争モード」追加。</li>
+              <li>軍情諜報機能・準備期間のグループ報酬一覧機能を追加。</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="item-card">
+          <summary class="item-summary">
+            <span class="item-summary-left"><span class="num-badge">二</span>漠北対決の仕様調整</span>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="item-content">
+            <ul>
+              <li>防衛人数を40人→24人に変更。陣眼の属性バフを10%→50%に変更。</li>
+              <li>出陣時間を12:00〜18:00とし、18時以降に対決開始（空き枠は自動配置）。</li>
+              <li>挑戦後に自動報告。「撤退再攻」「陣形突破追撃」の選択制に変更。</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="item-card">
+          <summary class="item-summary">
+            <span class="item-summary-left"><span class="num-badge">三</span>シルクロードの遊び方を調整</span>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="item-content">
+            <ul>
+              <li>メイン画面改善、1分あたりの銅貨収益を直接表示（効果は従来通り）。</li>
+              <li>全都市到達で取引許可証4枚。「通商総署」を追加。</li>
+              <li>無料通商回数（3時間で1回回復・最大5回、1回で1時間分収益）に変更。</li>
+              <li>通商緊急詔書1枚で10分間の収益を即時獲得。選択資源札の事前保存機能を追加。</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="item-card">
+          <summary class="item-summary">
+            <span class="item-summary-left"><span class="num-badge">四</span>霊獣朱雀のスキル効果を調整</span>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </summary>
+          <div class="item-content">
+            <ul>
+              <li>南明離火：異常ダメージ増加効果を追加付与。</li>
+              <li>朱雀血脈：発動するたびに自身の体力を一定割合追加回復。</li>
+              <li>業火流星：発動条件（失った体力）を緩和し、発動後に1ターンの特殊ダメージ軽減を付与。</li>
+            </ul>
+          </div>
+        </details>
+
+        <div class="simple-card"><span class="num-badge">五</span><span>道具の入手手段を最適化</span></div>
+        <div class="simple-card"><span class="num-badge">六</span><span>諸子百家における万霊・女媧の適合学派を調整</span></div>
+        <div class="simple-card"><span class="num-badge">七</span><span>イベントポスターの表示ルールを最適化</span></div>
+        <div class="simple-card"><span class="num-badge">八</span><span>時空征伐の挑戦中にバフを選ぶ体験を最適化</span></div>
+        <div class="simple-card"><span class="num-badge">九</span><span>一部の赤点の表示ロジックを最適化</span></div>
+        <div class="simple-card"><span class="num-badge">十</span><span>番付で未ランクイン時の表示を最適化</span></div>
+        <div class="simple-card"><span class="num-badge">十一</span><span>星象の昇級と開放時の効果を最適化</span></div>
+        <div class="simple-card"><span class="num-badge">十二</span><span>イベント宿駅のイベント収納ルールを調整</span></div>
+        <div class="simple-card"><span class="num-badge">十三</span><span>匈奴交戦の吉報宝箱内の演武挑戦券報酬を泰山挑戦券に変更</span></div>
+        <div class="simple-card"><span class="num-badge">十四</span><span>時代概要で一覧できる時代数を最適化</span></div>
+      </div>
+    </section>
+
+    <!-- 修復内容 -->
+    <section id="fix" class="section">
+      <div class="section-header">
+        <h2 class="section-title">修復内容</h2>
+        <span class="section-count">3項目</span>
+      </div>
+
+      <div class="card-list">
+        <div class="simple-card"><span class="num-badge">1</span><span>「シルクロード」の銅貨収入の計算式が正しく表示されない問題を修正しました</span></div>
+        <div class="simple-card"><span class="num-badge">2</span><span>「海上貿易」で、参謀官が出航した後に盟主の任命通知が消えない問題を修正しました</span></div>
+        <div class="simple-card"><span class="num-badge">3</span><span>「建築委任」で、使者と親友の推薦優先順位が逆になっている問題を修正しました</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    MOMAN TIME / UPDATE — 2026年9月10日 定例メンテナンス
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="トップへ戻る">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
